@@ -30,7 +30,7 @@ title: Languages
   <p style="margin: 0; padding: 4px 0 16px 0;">
     The timeline below illustrates when and in which areas I developed my English skills.
   </p>
-  <img src="/idilsezer/assets/images/en_timeline.png" alt="EN Timeline" style="width: 100%; height: auto;">
+  <img src="/idilsezer/assets/images/timeline_en.png" alt="EN Timeline" style="width: 100%; height: auto;">
   <table class="table-caplangsub" style="padding: 15px 0 10px 0;">
     <tr>
       <td>
