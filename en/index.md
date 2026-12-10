@@ -17,7 +17,7 @@ permalink: /en/
       <img src="/idilsezer/assets/images/box_eng.png" alt="Engineering">
     </button>
     <div class="homecard-content" style="
-      --card-image: url('/idilsezer/assets/images/plane_40.png');
+      --card-image: url('/idilsezer/assets/images/plane_blur_50.png');
       --card-color-top: #4d7e9d; --card-color-bottom: #20414d;
       color: #e6f5fe; padding: 15px 20px 20px 20px;">
       <p style="font-weight: 400; font-size: 32px; line-height: 1.2; margin: 5px 0 15px 0;">
