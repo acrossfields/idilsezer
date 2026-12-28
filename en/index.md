@@ -14,7 +14,7 @@ permalink: /en/
   
   <div class="homecard">
     <button class="homecard-button" type="button">
-      <img src="/idilsezer/assets/images/box_eng.png" alt="Engineering">
+      <img src="/idilsezer/assets/images/box_eng_new.png" alt="Engineering">
     </button>
     <div class="homecard-content" style="
       --card-image: url('/idilsezer/assets/images/box_eng_bglogo.png');
@@ -37,7 +37,7 @@ permalink: /en/
 
   <div class="homecard">
     <button class="homecard-button" type="button">
-      <img src="/idilsezer/assets/images/box_langcomm.png" alt="Language and Communication">
+      <img src="/idilsezer/assets/images/box_langcomm_new.png" alt="Language and Communication">
     </button>
     <div class="homecard-content" style="
       --card-image: url('/idilsezer/assets/images/study.png');
