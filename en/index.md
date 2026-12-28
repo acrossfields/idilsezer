@@ -37,10 +37,10 @@ permalink: /en/
 
   <div class="homecard">
     <button class="homecard-button" type="button">
-      <img src="/idilsezer/assets/images/box_langcomm.png" alt="Language and Communication">
+      <img src="/idilsezer/assets/images/box_langcomm2.png" alt="Language and Communication">
     </button>
     <div class="homecard-content" style="
-      --card-image: url('/idilsezer/assets/images/box_langcomm_bg.png');
+      --card-image: url('/idilsezer/assets/images/box_langcomm_bg2.png');
       --card-color-top: #d4855c; --card-color-bottom: #4f4339;
       color: #f9f3f1; padding: 15px 20px 20px 20px;">
       <p style="font-weight: 400; font-size: 32px; line-height: 1.2; margin: 5px 0 15px 0;">
